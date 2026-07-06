@@ -1,0 +1,23 @@
+# Terraform Variables Configuration
+# Copy this file to terraform.tfvars and update with your values
+
+# Azure region for resources
+# location = "canadacentral"
+
+# Environments to deploy (VM sizes)
+# environment = {
+#   "dev"  = "standard_B2s"
+#   "qa"   = "standard_B2s"
+#   "prod" = "standard_B2s"
+# }
+
+# Base name for Key Vault (random suffix will be added automatically)
+# keyvault_name = "azureuser25"
+
+# Additional users/service principals to grant Key Vault access
+# Get Object IDs using: az ad user show --id user@domain.com --query id -o tsv
+# additional_access_policies = {
+#   "admin-user"    = "12345678-1234-1234-1234-123456789012"
+#   "developer-1"   = "87654321-4321-4321-4321-210987654321"
+#   "app-identity"  = "abcdef12-3456-7890-abcd-ef1234567890"
+# }
